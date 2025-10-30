@@ -1,1 +1,4 @@
-./models/*
+models/model_l_x64_PCEL_x40_50ep.obj
+models/model_l_x64_PCEL.obj
+models/model_l_x64_PFL_x40_50ep.obj
+models/model_l_x64_PFL.obj
